@@ -1,0 +1,18 @@
+{"manifest_version": 3,
+"name":"cat extension",
+"version":"1.0" 
+,
+"description":"spinning cats everywhere",
+"content_scripts":[
+    {
+        "matches":["<all_urls>"],
+        "js":["content.js"]
+    }
+],
+"web_accessible_resources":[
+    {
+        "resources":["cat.png"],
+        "matches":["<all_urls>"]
+    }
+]
+}
